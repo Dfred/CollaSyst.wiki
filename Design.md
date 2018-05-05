@@ -1,6 +1,6 @@
-Welcome to the CoSyE wiki!
-
 # General Design
+
+There should be no technical background required to understand this document.
 
 ## Main Concepts
 
@@ -14,5 +14,3 @@ Welcome to the CoSyE wiki!
 
 # Extra ideas
 ## Collaboration incentives
-
-# Specific Design

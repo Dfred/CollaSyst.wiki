@@ -1,1 +1,4 @@
-Welcome to the CollaSyst wiki!
+### All contributions welcomed
+
+See specific topics and related pages in the box to right.
+

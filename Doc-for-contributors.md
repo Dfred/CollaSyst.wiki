@@ -1,3 +1,6 @@
+The project needs thinkers, graphic designers (skins...), developers, and translators.
+Hopefully testers will be needed soon ;)
+
 # Prerequisites 
 
 Get started with forking this github project: (TODO:link)
